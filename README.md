@@ -4,6 +4,8 @@ FaceMapping Desktop is a Windows research application for mapping exposed surfac
 
 [**Download the Windows installer**](https://github.com/ahmadmehri/FaceMapping-Kinect-Desktop/releases/download/v2.9.1-public.1/FaceMapping-Kinect-Desktop-2.9.1-public.1-win-x64.exe) · [Versioned release and checksum](https://github.com/ahmadmehri/FaceMapping-Kinect-Desktop/releases/tag/v2.9.1-public.1)
 
+For Kinect data capture directly on a phone, see [FaceMapping Standalone for Android](https://github.com/ahmadmehri/FaceMapping-Kinect-Android).
+
 ![Laboratory wall setup with a Kinect pointed at inclined panels and FaceMapping running on a laptop](01.png)
 
 *Laboratory wall setup. The laptop displays the analysed point cloud and stereonet.*
